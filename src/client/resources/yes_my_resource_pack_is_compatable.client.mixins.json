@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "gay.badstagram.yes_my_resource_pack_is_compatable.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "GameOptionsMixin",
+    "ResourcePackEntryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

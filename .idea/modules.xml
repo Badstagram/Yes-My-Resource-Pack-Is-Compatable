@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Yes_My_Resource_Pack_Is_Compatable.client.iml" filepath="$PROJECT_DIR$/.idea/modules/Yes_My_Resource_Pack_Is_Compatable.client.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Yes_My_Resource_Pack_Is_Compatable.main.iml" filepath="$PROJECT_DIR$/.idea/modules/Yes_My_Resource_Pack_Is_Compatable.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/Yes_My_Resource_Pack_Is_Compatable.test.iml" filepath="$PROJECT_DIR$/.idea/modules/Yes_My_Resource_Pack_Is_Compatable.test.iml" />
+    </modules>
+  </component>
+</project>
